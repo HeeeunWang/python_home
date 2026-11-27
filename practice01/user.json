@@ -1,0 +1,29 @@
+{
+    "heeeun": 
+    {
+        "name": "heeeun", 
+        "ismember": true, 
+        "age": 34,
+        "owned_items": null,
+        "wish_items": null,
+        "order_count": 0
+    }, 
+    "minju": 
+    {
+        "name": "minju", 
+        "ismember": true, 
+        "age": 21,
+        "owned_items": null,
+        "wish_items": null,
+        "order_count": 0
+    }, 
+    "yujin": 
+    {
+        "name": "yujin", 
+        "ismember": true, 
+        "age": 22,
+        "owned_items": null,
+        "wish_items": null,
+        "order_count": 0
+    }
+}

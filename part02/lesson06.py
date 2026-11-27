@@ -1,0 +1,11 @@
+import streamlit as st
+st.title("세션카운터")
+if "count" in st.session_state:
+    st.metric("현재값: 시작점", st.session_state.count)
+if "count" not in st.session_state:
+    st.session_state.count = 0
+if st.button("증가"):
+    st.session_state.count += 1
+if st.button("초기화"):
+    st.session_state.count = 0
+st.metric("현재값", st.session_state.count)

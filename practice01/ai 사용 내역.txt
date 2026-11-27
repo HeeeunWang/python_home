@@ -1,0 +1,41 @@
+for문에 사용할 값으로 딕셔너리의 내용 받는 방법
+> dict.values()으로 넘기기
+> dict.items() : (key, value) 튜플로 넘김
+> dict.keys() : key만 넘김
+
+for문에 사용할 값으로 리스트 두개 이용하는 방법
+> zip()
+> 짧은 리스트에 맞춰서 반환함 주의!
+
+sum_values(*args) 함수에 하드코딩이 아니라 코드로 가변적 입력값 넣는 방법
+> prices = [100, 200, 300]
+> sum_values(*prices) 로 넣으면 리스트로 들어가는게 아니라 개별 인수들로 들어감
+> 튜플, 집합(set), 딕셔너리 전부 가능
+> *tuple: 튜플 요소들을 개별 인수로
+> *set: 집합 요소들을 개별 인수로
+> *dict는 key값으로 언패킹함: *a.values(), *a.items()을 용도에 따라 사용
+> *dict.items() 는 ((key, value), (key, value), (key, value)) 형식으로
+
+
+
+
+json 파일 입출력
+dumps, loads > 문자열
+dump, load > .json 파일
+
+for list in lists: 로 사용할 때 lists 거꾸로 넣기
+> reversed
+
+int list 로 jion 사용하기
+> map(str, int_list)로 매핑해주기
+> map > 모든 요소에 동일한 함수를 적용할 때 사용
+prices = [1000, 2000, 3000]
+result = list(map(lambda x: x * 1.1, prices))
+> lambda 적용도 가능
+
+문자열에서 숫자만 가져오기
+int("".join(ch for ch in last_key if ch.isdigit()))
+> isdigit(문자열에서 한글자 한글자가 문자인지 숫자인지 확인해주는것)
+
+for-else문
+for문이 정상 종료된 경우에만 else 실행
