@@ -1,0 +1,5 @@
+정적 프로그램 : HTML
+> github으로도 배포 가능
+
+동적 프로그램 : python
+> github+streamlit으로 배포
