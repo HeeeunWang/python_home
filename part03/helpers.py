@@ -116,7 +116,7 @@ def query_with_sources(engine, question):
         raise ValueError('질문은 1~500글자로 입력하세요.')
     response = engine.query(question.strip())
     sources = []
-    for item in response.sources_nodes:
+    for item in response.source_nodes:
         meta = item.node.metadata
         sources.append({
             'name': meta.get('display_name', meta.get('file_name', '문서')),
